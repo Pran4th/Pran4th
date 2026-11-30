@@ -25,8 +25,8 @@ I’m most interested in systems that move from signal to decision to action: ag
 | [ProxyDefence](https://github.com/Pran4th/ProxyDefence) | Event-driven microservices, Kafka, ML risk scoring, PostgreSQL/Elasticsearch, and a React command center. |
 | [PayPal Shield](https://github.com/Pran4th/paypal-shield-) | Post-purchase trust agent that predicts chargeback risk, proposes interventions, and drafts human-approved dispute responses. |
 | [AI-first CRM](https://github.com/Pran4th/ai-first-crm-hcp) | LangGraph assistant that turns natural language into validated CRM operations with human confirmation. |
-| [UPI Switch](https://github.com/Pran4th/UPI-Switch) | Spring Boot core service, Go payment worker, and Kafka event backbone for a payment switch prototype. |
-| [NCERT Tutor](https://github.com/Pran4th/ncert-class12-tutor) | Local RAG system with citations, deterministic scope refusal, local embeddings, and Groq generation. |
+| [Shopify ZIP Pricing](https://github.com/Pran4th/shopify-zip-pricing-demo) | Shopify Theme App Extension and FastAPI backend for ZIP-code-based product pricing on the storefront. |
+| [SHL Recommender](https://github.com/Pran4th/shl-recommender) | Conversational assessment recommender using hybrid retrieval, deterministic conversation flow, and FastAPI. |
 
 ## Technical lanes
 
