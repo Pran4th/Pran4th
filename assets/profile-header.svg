@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Pranath Kedia — backend systems, security tooling, and AI automation</title>
+  <desc id="desc">A dark editorial profile header with warm ivory typography and a burnt-orange systems diagram.</desc>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#2b2b25" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#11120f" stop-opacity="0"/>
+      <stop offset="1" stop-color="#11120f" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="#11120f"/>
+  <rect width="1200" height="300" fill="url(#grid)" opacity="0.72"/>
+  <rect x="610" width="590" height="300" fill="url(#fade)"/>
+
+  <g transform="translate(72 66)">
+    <text x="0" y="0" fill="#c9653f" font-family="Courier New, monospace" font-size="15" letter-spacing="4">SYSTEMS / SECURITY / AGENTS</text>
+    <text x="0" y="66" fill="#f2ead8" font-family="Georgia, Times New Roman, serif" font-size="62" font-weight="700" letter-spacing="-1.5">Pranath Kedia</text>
+    <text x="2" y="111" fill="#b9b3a4" font-family="Georgia, Times New Roman, serif" font-size="25">Backend systems, security tooling, and AI automation.</text>
+    <text x="2" y="153" fill="#797466" font-family="Courier New, monospace" font-size="15" letter-spacing="1.2">EX-GOLDMAN SACHS STEM INTERN  ·  CEH  ·  OPEN SOURCE</text>
+    <rect x="2" y="184" width="118" height="5" fill="#c9653f"/>
+  </g>
+
+  <g transform="translate(782 52)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 156 C86 94 122 102 176 54 S292 18 344 76" stroke="#c9653f" stroke-width="2.5" opacity="0.9"/>
+    <path d="M16 156 C98 150 142 154 202 118 S306 104 344 76" stroke="#777163" stroke-width="1.5" opacity="0.72"/>
+    <path d="M176 54 C202 100 242 136 306 154" stroke="#777163" stroke-width="1.5" opacity="0.58"/>
+
+    <g fill="#11120f" stroke="#c9653f" stroke-width="2">
+      <circle cx="16" cy="156" r="8"/>
+      <circle cx="176" cy="54" r="8"/>
+      <circle cx="344" cy="76" r="8"/>
+    </g>
+    <g fill="#11120f" stroke="#777163" stroke-width="1.5">
+      <circle cx="202" cy="118" r="6"/>
+      <circle cx="306" cy="154" r="6"/>
+    </g>
+
+    <g font-family="Courier New, monospace" font-size="13" letter-spacing="1.5">
+      <text x="0" y="188" fill="#8f8878">INGEST</text>
+      <text x="139" y="32" fill="#8f8878">REASON</text>
+      <text x="304" y="54" fill="#8f8878">ACT</text>
+      <text x="230" y="181" fill="#555146">EVIDENCE</text>
+    </g>
+  </g>
+</svg>
